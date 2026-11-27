@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Воспроизводимый конвейер ЛР3, вариант 05 — NOIZEUS street."""
-
+#Этап 1. Подготовка данных и аудит датасета
 from __future__ import annotations
 import argparse
 import re
@@ -75,7 +75,7 @@ def inventory(dataset: Path) -> pd.DataFrame:
                          "status": f"ERROR: {exc}"})
     return pd.DataFrame(rows)
 
-
+#Этап 2. Математическое ядро и цифровая обработка сигналов (DSP)
 def locate_clean(dataset: Path, pid: str) -> Path | None:
     matches = [p for p in (dataset / "clean").glob("*.wav")
                if phrase_id(p) == pid.lower()]
@@ -129,7 +129,7 @@ def write_wav(path: Path, x: np.ndarray, sr: int, subtype: str):
     except Exception:
         sf.write(str(path), x, sr, subtype="PCM_16")
 
-
+#Этап 3. Спектральный анализ и визуализация
 def amplitude_spectrum(x: np.ndarray, sr: int):
     mono = np.mean(x, axis=1)
     n = len(mono)
@@ -223,7 +223,7 @@ def plot_phrase(pid: str, clean_path: Path, noisy_paths: dict[int, Path],
     fig.savefig(plot_dir / f"{pid}_filter_comparison.png", dpi=160)
     plt.close(fig)
 
-
+#Этап 4. Оркестрация конвейера, эксперимент и генерация отчёта
 def main():
     parser = argparse.ArgumentParser(description="ЛР3, вариант 05 — анализ NOIZEUS street")
     parser.add_argument("--dataset", type=Path, default=Path("dataset"))
