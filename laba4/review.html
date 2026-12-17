@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Проверка голосовых — вариант 05</title>
+<style>
+body{font:16px system-ui;max-width:1050px;margin:30px auto;padding:0 16px;background:#f5f7fa;color:#182536}
+article{background:white;padding:20px;margin:18px 0;border:1px solid #ccd5df;border-radius:10px}
+textarea{display:block;width:98%;min-height:85px;margin:10px 0}select,input,button{font:inherit;padding:7px;margin:5px}
+.draft{color:#5b6571}audio{display:block;width:100%;margin:12px 0}.warning{background:#fff0cf;padding:15px}
+</style>
+<h1>Ручная проверка 32 карточек</h1>
+<p class="warning">Черновик Vosk — не ручная расшифровка. Прослушайте запись целиком, выберите карточку и реального диктора, запишите все произнесённые слова (включая оговорки). Числа пишите словами. Отметьте проверку только после прослушивания. Не назначайте диктора по предположению.</p>
+<p>Открывайте через локальный сервер: <code>.\.venv\Scripts\python.exe -m http.server 8000 --bind 127.0.0.1</code>, затем <code>http://127.0.0.1:8000/review.html</code>.</p>
+<p>Импорт сохранённой разметки JSON: <input id="import" type="file" accept=".json"></p>
+<button id="download">Скачать annotations.json</button><span id="status"></span>
+<main id="clips"></main>
+<script>
+'use strict';
+let data, rows;
+const key='laba4-manual-annotations-v1';
+const $=id=>document.getElementById(id);
+const node=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
+function save(){localStorage.setItem(key,JSON.stringify(rows));update();}
+function update(){
+ const used=new Set(), duplicates=[];
+ for(const r of rows)if(r.card_id){if(used.has(r.card_id))duplicates.push(r.card_id);used.add(r.card_id);}
+ const missing=data.cards.filter(c=>!used.has(c.card_id)).map(c=>c.card_id);
+ $('status').textContent=` Записей: ${rows.length}; проверено: ${rows.filter(r=>r.manual_verified==='1').length}. Не назначены карточки: ${missing.join(', ')||'нет'}. Повторы: ${duplicates.join(', ')||'нет'}.`;
+}
+function render(){
+ $('clips').replaceChildren();
+ data.recordings.forEach((rec,i)=>{
+  const r=rows[i],box=node('article');
+  box.append(node('h2',`${i+1}. ${rec.source_file} (${rec.duration_seconds} с)`));
+  const audio=node('audio');audio.controls=true;audio.preload='none';audio.src=rec.wav_path;box.append(audio);
+  const select=node('select');select.append(new Option('Выберите карточку',''));
+  for(const c of data.cards)select.append(new Option(`${c.card_id} [${c.split}] — ${c.scenario}`,c.card_id));
+  select.value=r.card_id;select.onchange=()=>{r.card_id=select.value;save();};box.append(select);
+  const speaker=node('input');speaker.placeholder='Диктор: S01, S02…';speaker.value=r.speaker_id;
+  speaker.oninput=()=>{r.speaker_id=speaker.value.trim();save();};box.append(speaker);
+  box.append(node('p', 'Ручная дословная расшифровка:'));
+  const text=node('textarea');text.value=r.transcript_manual;
+  text.oninput=()=>{r.transcript_manual=text.value;r.manual_verified='0';verified.checked=false;save();};box.append(text);
+  const label=node('label'),verified=node('input');verified.type='checkbox';verified.checked=r.manual_verified==='1';
+  verified.onchange=()=>{r.manual_verified=verified.checked?'1':'0';save();};
+  label.append(verified,document.createTextNode('Проверено на слух; карточка и диктор подтверждены'));box.append(label);
+  const details=node('details'),summary=node('summary','Показать черновик Vosk (может содержать ошибки)');
+  details.append(summary,node('p',rec.transcript_draft||'[пусто]'));details.className='draft';box.append(details);
+  $('clips').append(box);
+ });update();
+}
+function loadRows(input){
+ if(!Array.isArray(input))throw Error('Ожидается массив разметки');
+ const map=new Map(input.map(r=>[r.source_file,r]));
+ rows=data.recordings.map(rec=>({...{source_file:rec.source_file,card_id:'',speaker_id:'',transcript_manual:'',manual_verified:'0'},...map.get(rec.source_file)}));
+}
+$('download').onclick=()=>{
+ const a=node('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}));a.download='annotations.json';a.click();URL.revokeObjectURL(a.href);
+};
+$('import').onchange=async event=>{try{loadRows(JSON.parse(await event.target.files[0].text()));save();render();}catch(e){alert(e.message);}};
+fetch('review_data.json').then(r=>{if(!r.ok)throw Error('Сначала запустите main.py prepare');return r.json();}).then(d=>{
+ data=d;let saved;try{saved=JSON.parse(localStorage.getItem(key));}catch{}loadRows(saved||data.annotations);render();
+}).catch(e=>{$('status').textContent=e.message;});
+</script>
+</html>

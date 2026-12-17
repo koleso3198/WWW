@@ -1,0 +1,323 @@
+{
+  "ok": false,
+  "errors": [
+    "dataset.csv, строка 2, V05-account-A1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 3, V05-account-A2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 4, V05-account-A3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 5, V05-account-A4: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 6, V05-account-B1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 7, V05-account-B2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 8, V05-account-B3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 9, V05-account-B4: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 10, V05-network-A1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 11, V05-network-A2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 12, V05-network-A3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 13, V05-network-A4: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 14, V05-network-B1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 15, V05-network-B2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 16, V05-network-B3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 17, V05-network-B4: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 18, V05-printer-A1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 19, V05-printer-A2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 20, V05-printer-A3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 21, V05-printer-A4: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 22, V05-printer-B1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 23, V05-printer-B2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 24, V05-printer-B3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 25, V05-printer-B4: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 26, V05-software-A1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 27, V05-software-A2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 28, V05-software-A3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 29, V05-software-A4: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 30, V05-software-B1: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 31, V05-software-B2: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 32, V05-software-B3: не заполнен/некорректен speaker_id",
+    "dataset.csv, строка 33, V05-software-B4: не заполнен/некорректен speaker_id"
+  ],
+  "warnings": [
+    "audio/V05-network-A1.wav: длительность 4.42 с вне ориентира 5–20 с"
+  ],
+  "class_counts": {
+    "train": {
+      "account": 4,
+      "network": 4,
+      "printer": 4,
+      "software": 4
+    },
+    "test": {
+      "account": 4,
+      "network": 4,
+      "printer": 4,
+      "software": 4
+    }
+  },
+  "speaker_counts": {
+    "UNKNOWN": {
+      "train": 16,
+      "test": 16
+    }
+  },
+  "wav_info": {
+    "V05-account-A1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 80640,
+      "compression": "NONE",
+      "duration_seconds": 5.04
+    },
+    "V05-account-A2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 127360,
+      "compression": "NONE",
+      "duration_seconds": 7.96
+    },
+    "V05-account-A3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 83840,
+      "compression": "NONE",
+      "duration_seconds": 5.24
+    },
+    "V05-account-A4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 99200,
+      "compression": "NONE",
+      "duration_seconds": 6.2
+    },
+    "V05-account-B1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 123520,
+      "compression": "NONE",
+      "duration_seconds": 7.72
+    },
+    "V05-account-B2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 133440,
+      "compression": "NONE",
+      "duration_seconds": 8.34
+    },
+    "V05-account-B3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 130560,
+      "compression": "NONE",
+      "duration_seconds": 8.16
+    },
+    "V05-account-B4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 144640,
+      "compression": "NONE",
+      "duration_seconds": 9.04
+    },
+    "V05-network-A1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 70720,
+      "compression": "NONE",
+      "duration_seconds": 4.42
+    },
+    "V05-network-A2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 92160,
+      "compression": "NONE",
+      "duration_seconds": 5.76
+    },
+    "V05-network-A3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 103040,
+      "compression": "NONE",
+      "duration_seconds": 6.44
+    },
+    "V05-network-A4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 97280,
+      "compression": "NONE",
+      "duration_seconds": 6.08
+    },
+    "V05-network-B1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 113600,
+      "compression": "NONE",
+      "duration_seconds": 7.1
+    },
+    "V05-network-B2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 138880,
+      "compression": "NONE",
+      "duration_seconds": 8.68
+    },
+    "V05-network-B3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 110080,
+      "compression": "NONE",
+      "duration_seconds": 6.88
+    },
+    "V05-network-B4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 125760,
+      "compression": "NONE",
+      "duration_seconds": 7.86
+    },
+    "V05-printer-A1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 97280,
+      "compression": "NONE",
+      "duration_seconds": 6.08
+    },
+    "V05-printer-A2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 83200,
+      "compression": "NONE",
+      "duration_seconds": 5.2
+    },
+    "V05-printer-A3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 124800,
+      "compression": "NONE",
+      "duration_seconds": 7.8
+    },
+    "V05-printer-A4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 119040,
+      "compression": "NONE",
+      "duration_seconds": 7.44
+    },
+    "V05-printer-B1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 92480,
+      "compression": "NONE",
+      "duration_seconds": 5.78
+    },
+    "V05-printer-B2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 128000,
+      "compression": "NONE",
+      "duration_seconds": 8.0
+    },
+    "V05-printer-B3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 119360,
+      "compression": "NONE",
+      "duration_seconds": 7.46
+    },
+    "V05-printer-B4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 133760,
+      "compression": "NONE",
+      "duration_seconds": 8.36
+    },
+    "V05-software-A1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 114240,
+      "compression": "NONE",
+      "duration_seconds": 7.14
+    },
+    "V05-software-A2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 91520,
+      "compression": "NONE",
+      "duration_seconds": 5.72
+    },
+    "V05-software-A3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 124800,
+      "compression": "NONE",
+      "duration_seconds": 7.8
+    },
+    "V05-software-A4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 111360,
+      "compression": "NONE",
+      "duration_seconds": 6.96
+    },
+    "V05-software-B1": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 104640,
+      "compression": "NONE",
+      "duration_seconds": 6.54
+    },
+    "V05-software-B2": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 92160,
+      "compression": "NONE",
+      "duration_seconds": 5.76
+    },
+    "V05-software-B3": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 85120,
+      "compression": "NONE",
+      "duration_seconds": 5.32
+    },
+    "V05-software-B4": {
+      "channels": 1,
+      "sample_width": 2,
+      "sample_rate": 16000,
+      "frames": 122560,
+      "compression": "NONE",
+      "duration_seconds": 7.66
+    }
+  },
+  "common_cards": [],
+  "test_speakers_seen_in_train": [
+    "UNKNOWN"
+  ],
+  "new_test_speakers": []
+}

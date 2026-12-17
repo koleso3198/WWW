@@ -1,0 +1,7 @@
+.venv/
+.tools/
+.cache/
+__pycache__/
+*.py[cod]
+models/
+.github-upload/

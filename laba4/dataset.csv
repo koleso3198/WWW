@@ -1,0 +1,33 @@
+﻿clip_id,wav_path,speaker_id,card_id,category,split,transcript_manual
+V05-account-A1,audio/V05-account-A1.wav,UNKNOWN,V05-account-A1,account,train,Не могу вспомнить пароль от рабочей учётной записи. Помогите его сбросить.
+V05-account-A2,audio/V05-account-A2.wav,UNKNOWN,V05-account-A2,account,train,"Ввожу правильный пароль, но система дополнительно запрашивает код, который я не могу получить. Помогите войти."
+V05-account-A3,audio/V05-account-A3.wav,UNKNOWN,V05-account-A3,account,train,"Я новый сотрудник, и моя учётная запись пока не активна. Помогите её активировать."
+V05-account-A4,audio/V05-account-A4.wav,UNKNOWN,V05-account-A4,account,train,"Несколько раз ошибся при вводе пароля, профиль заблокировался. Прошу разблокировать доступ."
+V05-account-B1,audio/V05-account-B1.wav,UNKNOWN,V05-account-B1,account,test,У меня новый телефон. Помогите настроить на нём приложение для подтверждения входа в рабочую учётную запись.
+V05-account-B2,audio/V05-account-B2.wav,UNKNOWN,V05-account-B2,account,test,"Получил письмо для восстановления пароля, но ссылки для сброса в нём нет. Помогите восстановить доступ."
+V05-account-B3,audio/V05-account-B3.wav,UNKNOWN,V05-account-B3,account,test,"Хочу заменить временный пароль от рабочей учётной записи на постоянный. Подскажите, как это сделать."
+V05-account-B4,audio/V05-account-B4.wav,UNKNOWN,V05-account-B4,account,test,Потерял токен для входа и теперь не могу зайти в учётную запись. Помогите восстановить доступ.
+V05-network-A1,audio/V05-network-A1.wav,UNKNOWN,V05-network-A1,network,train,На компьютере не отображается офисная сеть вай фай. Помогите подключиться.
+V05-network-A2,audio/V05-network-A2.wav,UNKNOWN,V05-network-A2,network,train,"Когда работаю через вай фай, видеозвонки постоянно обрываются. Помогите разобраться с соединением."
+V05-network-A3,audio/V05-network-A3.wav,UNKNOWN,V05-network-A3,network,train,Работаю дома и не могу открыть внутренние ресурсы через ви пи эн. Помогите восстановить доступ.
+V05-network-A4,audio/V05-network-A4.wav,UNKNOWN,V05-network-A4,network,train,После замены сетевого кабеля не получаю адрес. Помогите настроить подключение.
+V05-network-B1,audio/V05-network-B1.wav,UNKNOWN,V05-network-B1,network,test,В переговорной у нескольких сотрудников одновременно пропал интернет. Прошу проверить подключение.
+V05-network-B2,audio/V05-network-B2.wav,UNKNOWN,V05-network-B2,network,test,На ноутбуке офисный вай фай работает только возле двери. В остальных местах комнаты связи нет. Помогите разобраться.
+V05-network-B3,audio/V05-network-B3.wav,UNKNOWN,V05-network-B3,network,test,"Из дома подключаюсь к ви пи эн, а внутренняя папка всё равно не открывается. Помогите получить к ней доступ."
+V05-network-B4,audio/V05-network-B4.wav,UNKNOWN,V05-network-B4,network,test,"Гостевая сеть отображается в списке доступных, но подключиться к ней не получается. Помогите настроить соединение."
+V05-printer-A1,audio/V05-printer-A1.wav,UNKNOWN,V05-printer-A1,printer,train,"Отправил документ на печать, но он завис в очереди и не печатается. Помогите устранить проблему."
+V05-printer-A2,audio/V05-printer-A2.wav,UNKNOWN,V05-printer-A2,printer,train,"Принтер мнёт бумагу перед подачей из лотка. Прошу проверить, в чём причина."
+V05-printer-A3,audio/V05-printer-A3.wav,UNKNOWN,V05-printer-A3,printer,train,"После сканирования сохраняется пустой файл, хотя документ лежит в сканере. Помогите разобраться."
+V05-printer-A4,audio/V05-printer-A4.wav,UNKNOWN,V05-printer-A4,printer,train,На распечатанных документах появилась чёрная полоса. Помогите восстановить нормальное качество печати.
+V05-printer-B1,audio/V05-printer-B1.wav,UNKNOWN,V05-printer-B1,printer,test,"Установил новый картридж, но принтер его не распознаёт. Помогите устранить проблему."
+V05-printer-B2,audio/V05-printer-B2.wav,UNKNOWN,V05-printer-B2,printer,test,После сканирования страницы в файле оказываются перевёрнуты вверх ногами. Помогите настроить правильную ориентацию.
+V05-printer-B3,audio/V05-printer-B3.wav,UNKNOWN,V05-printer-B3,printer,test,"Выбираю двустороннюю печать, но принтер печатает только на одной стороне листа. Помогите разобраться с настройками."
+V05-printer-B4,audio/V05-printer-B4.wav,UNKNOWN,V05-printer-B4,printer,test,При попытке печати компьютер предлагает только сохранить документ в файл. Офисного принтера в списке нет. Помогите его подключить.
+V05-software-A1,audio/V05-software-A1.wav,UNKNOWN,V05-software-A1,software,train,При открытии файла табличный редактор сам закрывается. Помогите открыть документ без сбоя.
+V05-software-A2,audio/V05-software-A2.wav,UNKNOWN,V05-software-A2,software,train,Для работы нужен редактор пи ди эф. Прошу установить подходящую программу.
+V05-software-A3,audio/V05-software-A3.wav,UNKNOWN,V05-software-A3,software,train,После обновления приложение календаря перестало запускаться. Помогите восстановить его работу.
+V05-software-A4,audio/V05-software-A4.wav,UNKNOWN,V05-software-A4,software,train,"Текстовый редактор сообщает, что нужно продлить лицензию. Помогите решить вопрос с лицензией."
+V05-software-B1,audio/V05-software-B1.wav,UNKNOWN,V05-software-B1,software,test,Программа для презентаций зависает при экспорте слайдов. Помогите завершить экспорт без зависания.
+V05-software-B2,audio/V05-software-B2.wav,UNKNOWN,V05-software-B2,software,test,После обновления в приложении для заметок исчезло меню. Помогите его вернуть.
+V05-software-B3,audio/V05-software-B3.wav,UNKNOWN,V05-software-B3,software,test,На новом компьютере нет архиватора. Прошу установить программу для работы с архивами.
+V05-software-B4,audio/V05-software-B4.wav,UNKNOWN,V05-software-B4,software,test,"В программе для создания схем перестал сохраняться проект. Помогите восстановить сохранение, чтобы не потерять работу."

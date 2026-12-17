@@ -1,0 +1,290 @@
+{
+  "V05-network-B1": {
+    "source_file": "audio_2026-12-17_18-11-39.ogg",
+    "original_vosk_draft": "переговорную несколько сотрудников одновременно пропал интернет прошу проверить подключения",
+    "reference_text": "В переговорной у нескольких сотрудников одновременно пропал интернет. Прошу проверить подключение.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-network-B2": {
+    "source_file": "audio_2026-12-17_18-12-42.ogg",
+    "original_vosk_draft": "но ноутбуки офисный вай фай работает только возле двери остальных местах комнаты связи нет помогите разобраться",
+    "reference_text": "На ноутбуке офисный вай фай работает только возле двери. В остальных местах комнаты связи нет. Помогите разобраться.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-network-B3": {
+    "source_file": "audio_2026-12-17_18-13-02.ogg",
+    "original_vosk_draft": "из дома подключались к себе на внутренняя папка все равно не открывается помогите получить к ней доступ",
+    "reference_text": "Из дома подключаюсь к ви пи эн, а внутренняя папка всё равно не открывается. Помогите получить к ней доступ.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-network-B4": {
+    "source_file": "audio_2026-12-17_18-13-05.ogg",
+    "original_vosk_draft": "гостевая сети отображается в списке доступных на подключиться к ней не получается помогите мне строить соединение",
+    "reference_text": "Гостевая сеть отображается в списке доступных, но подключиться к ней не получается. Помогите настроить соединение.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-B1": {
+    "source_file": "audio_2026-12-17_18-13-08.ogg",
+    "original_vosk_draft": "установил новый карст решено принтер его не распознает помогите устранить проблему",
+    "reference_text": "Установил новый картридж, но принтер его не распознаёт. Помогите устранить проблему.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-B2": {
+    "source_file": "audio_2026-12-17_18-13-12.ogg",
+    "original_vosk_draft": "после сканирования страницы файле оказывается перевернуть вверх ногами монахиня строить правильную ориентацию",
+    "reference_text": "После сканирования страницы в файле оказываются перевёрнуты вверх ногами. Помогите настроить правильную ориентацию.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-B3": {
+    "source_file": "audio_2026-12-17_18-13-15.ogg",
+    "original_vosk_draft": "выбирая двухсторонняя печать на принтер печатает только на одной стороне листа помогите разобраться с настройка",
+    "reference_text": "Выбираю двустороннюю печать, но принтер печатает только на одной стороне листа. Помогите разобраться с настройками.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-B4": {
+    "source_file": "audio_2026-12-17_18-13-17.ogg",
+    "original_vosk_draft": "при попытке печати компьютер предлагает только сохранить документов офисного принтера списке нет помогите его подключить",
+    "reference_text": "При попытке печати компьютер предлагает только сохранить документ в файл. Офисного принтера в списке нет. Помогите его подключить.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-B1": {
+    "source_file": "audio_2026-12-17_18-13-19.ogg",
+    "original_vosk_draft": "программа для презентации зависает при экспертиз слайдов помогите завершить экспорт без зависание",
+    "reference_text": "Программа для презентаций зависает при экспорте слайдов. Помогите завершить экспорт без зависания.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-B2": {
+    "source_file": "audio_2026-12-17_18-13-29.ogg",
+    "original_vosk_draft": "после обновление в приложение для заметок исчезла меню помогите его вернуть",
+    "reference_text": "После обновления в приложении для заметок исчезло меню. Помогите его вернуть.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-B3": {
+    "source_file": "audio_2026-12-17_18-13-32.ogg",
+    "original_vosk_draft": "оно компьютеры нет архиваторы прошу установить программа для работы с архивами",
+    "reference_text": "На новом компьютере нет архиватора. Прошу установить программу для работы с архивами.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-B4": {
+    "source_file": "audio_2026-12-17_18-13-44.ogg",
+    "original_vosk_draft": "в программе для создания схем перестал сохранятся проект помогите восстановить сохранение чтобы не потерять работу",
+    "reference_text": "В программе для создания схем перестал сохраняться проект. Помогите восстановить сохранение, чтобы не потерять работу.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-A3": {
+    "source_file": "audio_2026-12-17_18-15-19.ogg",
+    "original_vosk_draft": "после сканирование сохраняется пустой файл хотя документ лежит в сканере помогите разобраться",
+    "reference_text": "После сканирования сохраняется пустой файл, хотя документ лежит в сканере. Помогите разобраться.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-A4": {
+    "source_file": "audio_2026-12-17_18-15-22.ogg",
+    "original_vosk_draft": "на распечатанный документах появилась чёрная полоса помогите восстановить нормальное качество печати",
+    "reference_text": "На распечатанных документах появилась чёрная полоса. Помогите восстановить нормальное качество печати.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-A1": {
+    "source_file": "audio_2026-12-17_18-15-25.ogg",
+    "original_vosk_draft": "при открытие файла табличной редактора сам закрывается помогите открыть документ без боя",
+    "reference_text": "При открытии файла табличный редактор сам закрывается. Помогите открыть документ без сбоя.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-A2": {
+    "source_file": "audio_2026-12-17_18-15-28.ogg",
+    "original_vosk_draft": "для работы нужен редактор подавив прошу установить подходящую программу",
+    "reference_text": "Для работы нужен редактор пи ди эф. Прошу установить подходящую программу.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-A3": {
+    "source_file": "audio_2026-12-17_18-15-30.ogg",
+    "original_vosk_draft": "после обновление приложение календаря перестала запускаться помогите восстановить его работу",
+    "reference_text": "После обновления приложение календаря перестало запускаться. Помогите восстановить его работу.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-software-A4": {
+    "source_file": "audio_2026-12-17_18-15-36.ogg",
+    "original_vosk_draft": "текстовый редактор сообщает что нужно продлить лицензию помогите решить вопрос лицензий",
+    "reference_text": "Текстовый редактор сообщает, что нужно продлить лицензию. Помогите решить вопрос с лицензией.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-B1": {
+    "source_file": "audio_2026-12-17_18-15-39.ogg",
+    "original_vosk_draft": "у меня новый телефон помогите настроить на нем приложение для подтверждение входа в рабочие учётную запись",
+    "reference_text": "У меня новый телефон. Помогите настроить на нём приложение для подтверждения входа в рабочую учётную запись.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-B2": {
+    "source_file": "audio_2026-12-17_18-15-41.ogg",
+    "original_vosk_draft": "получил письмо для восстановления пароля но ссылки для спроса в нем нет помогите восстановить доступ",
+    "reference_text": "Получил письмо для восстановления пароля, но ссылки для сброса в нём нет. Помогите восстановить доступ.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-B3": {
+    "source_file": "audio_2026-12-17_18-15-43.ogg",
+    "original_vosk_draft": "хочу заменить временный пароль от рабочий учётной записи на постоянной подскажите как это сделать",
+    "reference_text": "Хочу заменить временный пароль от рабочей учётной записи на постоянный. Подскажите, как это сделать.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-B4": {
+    "source_file": "audio_2026-12-17_18-15-45.ogg",
+    "original_vosk_draft": "потерял токен для входа и теперь не могу зайти в учётную запись помогите восстановить доступ",
+    "reference_text": "Потерял токен для входа и теперь не могу зайти в учётную запись. Помогите восстановить доступ.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-A2": {
+    "source_file": "audio_2026-12-17_18-16-16.ogg",
+    "original_vosk_draft": "ввожу правильный пароль но система дополнительно запрашивает код который я не могу получить помогите у войти",
+    "reference_text": "Ввожу правильный пароль, но система дополнительно запрашивает код, который я не могу получить. Помогите войти.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-A3": {
+    "source_file": "audio_2026-12-17_18-16-19.ogg",
+    "original_vosk_draft": "новые сотрудник и моя учётную запись пока не активно помогите и активировать",
+    "reference_text": "Я новый сотрудник, и моя учётная запись пока не активна. Помогите её активировать.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-A4": {
+    "source_file": "audio_2026-12-17_18-16-22.ogg",
+    "original_vosk_draft": "несколько раз ошибся приводя пароля профиль заблокировал себя прошу разблокировать доступ",
+    "reference_text": "Несколько раз ошибся при вводе пароля, профиль заблокировался. Прошу разблокировать доступ.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-network-A1": {
+    "source_file": "audio_2026-12-17_18-16-25.ogg",
+    "original_vosk_draft": "на компьютеры не отображаются сносить вай фай помогите подключиться",
+    "reference_text": "На компьютере не отображается офисная сеть вай фай. Помогите подключиться.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-network-A2": {
+    "source_file": "audio_2026-12-17_18-16-28.ogg",
+    "original_vosk_draft": "когда работаю через вай фай видео звонки постоянно обрываются помогите разобраться соединением",
+    "reference_text": "Когда работаю через вай фай, видеозвонки постоянно обрываются. Помогите разобраться с соединением.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-network-A3": {
+    "source_file": "audio_2026-12-17_18-16-30.ogg",
+    "original_vosk_draft": "работаю грома и не могу открыть внутренние ресурсы через и пьян помогите восстановить индусов",
+    "reference_text": "Работаю дома и не могу открыть внутренние ресурсы через ви пи эн. Помогите восстановить доступ.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-network-A4": {
+    "source_file": "audio_2026-12-17_18-16-32.ogg",
+    "original_vosk_draft": "после замена сетевого кабеля не получают адрес помогите настроить включение",
+    "reference_text": "После замены сетевого кабеля не получаю адрес. Помогите настроить подключение.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-A1": {
+    "source_file": "audio_2026-12-17_18-16-34.ogg",
+    "original_vosk_draft": "как правило документ на печать но он завис очередь и не печатается помогите устранить проблему",
+    "reference_text": "Отправил документ на печать, но он завис в очереди и не печатается. Помогите устранить проблему.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-printer-A2": {
+    "source_file": "audio_2026-12-17_18-16-42.ogg",
+    "original_vosk_draft": "принтеры меня бумагу перед подачей из лотка прошу проверить в чем причина",
+    "reference_text": "Принтер мнёт бумагу перед подачей из лотка. Прошу проверить, в чём причина.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  },
+  "V05-account-A1": {
+    "source_file": "audio_2026-12-17_18-30-38.ogg",
+    "original_vosk_draft": "не могу вспомнить пароль от рабочие учётные записи помогите его спросите",
+    "reference_text": "Не могу вспомнить пароль от рабочей учётной записи. Помогите его сбросить.",
+    "text_type": "edited_vosk_draft_not_manual",
+    "verified_by_listening": false,
+    "speaker_identity": "unknown",
+    "mapping_confirmed_by_listening": false
+  }
+}

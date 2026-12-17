@@ -1,0 +1,26 @@
+{
+  "macro_f1_manual": 0.798611111111111,
+  "macro_f1_asr": 0.740079365079365,
+  "delta_asr_minus_manual": -0.058531746031746046,
+  "changed_predictions": 1,
+  "empty_asr": 0,
+  "class_order": [
+    "account",
+    "network",
+    "printer",
+    "software"
+  ],
+  "versions": {
+    "vosk": "0.3.45",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "python": "3.11.18",
+  "model": "models/vosk-model-small-ru-0.22",
+  "provisional": true,
+  "train_count": 16,
+  "test_count": 16,
+  "reference_text_type": "edited_vosk_draft_not_manual",
+  "strict_audit_passed": false
+}
